@@ -1,0 +1,90 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; /* Mengatur jenis huruf standar yang bersih */
+    background-color: #f4f7f6; /* Memberikan warna latar belakang halaman abu-abu muda */
+    color: #333; /* Mengatur warna teks utama agar tidak terlalu hitam pekat */
+    margin: 0; /* Menghilangkan margin bawaan browser */
+    padding: 20px; /* Memberikan jarak di sekeliling halaman */
+}
+
+.container {
+    max-width: 800px; /* Membatasi lebar maksimal kotak konten utama */
+    margin: 0 auto; /* Membuat posisi kotak berada tepat di tengah layar */
+    background: #ffffff; /* Memberikan warna latar putih pada kotak konten */
+    padding: 30px; /* Memberikan jarak di dalam kotak konten */
+    border-radius: 10px; /* Membuat sudut kotak menjadi melengkung halus */
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05); /* Memberikan efek bayangan tipis yang elegan */
+}
+
+h2, h3 {
+    color: #2c3e50; /* Memberikan warna biru gelap pada teks judul */
+    border-bottom: 2px solid #ecf0f1; /* Memberikan garis bawah pembatas tipis */
+    padding-bottom: 10px; /* Memberikan jarak antara teks judul dan garis bawah */
+}
+
+.form-group {
+    margin-bottom: 15px; /* Memberikan jarak antar elemen formulir */
+}
+
+label {
+    display: block; /* Mengatur label agar tampil dalam satu baris penuh ke bawah */
+    margin-bottom: 5px; /* Memberikan jarak antara teks label dan kotak input */
+    font-weight: bold; /* Menebalkan teks label */
+}
+
+input[type="text"], input[type="number"], select {
+    width: 100%; /* Mengatur lebar kotak input agar memenuhi container */
+    padding: 10px; /* Memberikan ruang di dalam kotak input */
+    border: 1px solid #bdc3c7; /* Memberikan garis tepi tipis berwarna abu-abu */
+    border-radius: 5px; /* Melengkungkan sudut kotak input */
+    box-sizing: border-box; /* Memastikan padding tidak merusak lebar 100% */
+}
+
+button {
+    background-color: #27ae60; /* Memberikan warna latar tombol hijau */
+    color: white; /* Mengatur warna teks tombol menjadi putih */
+    padding: 10px 20px; /* Mengatur ukuran ketebalan dan panjang tombol */
+    border: none; /* Menghilangkan garis tepi tombol */
+    border-radius: 5px; /* Melengkungkan sudut tombol */
+    cursor: pointer; /* Mengubah kursor menjadi bentuk tangan saat diarahkan ke tombol */
+    font-size: 16px; /* Mengatur ukuran teks tombol */
+    font-weight: bold; /* Menebalkan teks tombol */
+}
+
+button:hover {
+    background-color: #219653; /* Mengubah warna hijau menjadi sedikit lebih gelap saat mouse menyentuh tombol */
+}
+
+table {
+    width: 100%; /* Mengatur agar tabel memenuhi lebar kontainer */
+    border-collapse: collapse; /* Menggabungkan garis tepi sel tabel agar menyatu rapi */
+    margin-top: 20px; /* Memberikan jarak di atas tabel */
+}
+
+table, th, td {
+    border: 1px solid #dcdde1; /* Memberikan garis tepi tipis pada tabel, kepala sel, dan isi sel */
+}
+
+th, td {
+    padding: 12px; /* Memberikan ruang di dalam setiap sel tabel */
+    text-align: left; /* Mengatur posisi teks agar rata kiri */
+}
+
+th {
+    background-color: #f8f9fa; /* Memberikan warna latar abu-abu sangat muda pada bagian kepala tabel */
+}
+
+.alert-success {
+    background-color: #d4edda; /* Memberikan warna latar hijau muda untuk pemberitahuan sukses */
+    color: #155724; /* Memberikan warna teks hijau gelap */
+    padding: 10px; /* Memberikan ruang di dalam kotak pemberitahuan */
+    border-radius: 5px; /* Melengkungkan sudut kotak */
+    margin-bottom: 15px; /* Memberikan jarak di bawah kotak pemberitahuan */
+}
+
+.alert-error {
+    background-color: #f8d7da; /* Memberikan warna latar merah muda untuk pemberitahuan error */
+    color: #721c24; /* Memberikan warna teks merah gelap */
+    padding: 10px; /* Memberikan ruang di dalam kotak */
+    border-radius: 5px; /* Melengkungkan sudut kotak */
+    margin-bottom: 15px; /* Memberikan jarak di bawah kotak */
+}
