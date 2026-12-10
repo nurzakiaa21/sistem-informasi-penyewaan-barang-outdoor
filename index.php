@@ -1,19 +1,16 @@
 <?php
-// Memanggil kelas model OOP dan service database
 require_once 'models/Tenda.php';
 require_once 'models/Carrier.php';
 require_once 'models/AlatMasak.php';
 require_once 'services/TransaksiService.php';
 require_once 'services/BarangService.php';
 
-// Instansiasi objek layanan database
 $transaksiService = new TransaksiService();
 $barangService = new BarangService();
 
 $pesan = "";
 $error = "";
 
-// 2. PROSES KETIKA TOMBOL "KEMBALIKAN" DIKLIK
 if (isset($_GET['aksi']) && $_GET['aksi'] === 'kembali' && isset($_GET['id'])) {
     try {
         $idTransaksi = (int)$_GET['id'];
@@ -26,7 +23,7 @@ if (isset($_GET['aksi']) && $_GET['aksi'] === 'kembali' && isset($_GET['id'])) {
             $denda = 0;
             if ($tglHariIni > $tglRencana) {
                 $selisihHari = $tglRencana->diff($tglHariIni)->days;
-                $tarifDendaPerHari = 15000; // Tarif denda keterlambatan Rp 15.000 / hari
+                $tarifDendaPerHari = 15000;
                 $denda = $selisihHari * $tarifDendaPerHari;
             }
 
@@ -46,7 +43,6 @@ if (isset($_GET['aksi']) && $_GET['aksi'] === 'kembali' && isset($_GET['id'])) {
     }
 }
 
-// 1. PROSES KETIKA TOMBOL "PROSES SEWA" DITEKAN
 if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['aksi']) && $_POST['aksi'] === 'sewa') {
     try {
         $namaPenyewa = trim($_POST['nama_penyewa'] ?? '');
@@ -130,12 +126,10 @@ $riwayat = $transaksiService->ambilSemuaTransaksi();
         <div class="alert-error"><?= $error; ?></div>
     <?php endif; ?>
 
-    <!-- Informasi Kebijakan Denda -->
     <div class="info-denda">
         <strong>Perhatian Kebijakan Denda:</strong> Keterlambatan pengembalian barang dari tanggal rencana akan dikenakan denda otomatis sebesar **Rp 15.000 per hari**.
     </div>
 
-    <!-- Form Penyewaan -->
     <form method="POST" action="">
         <input type="hidden" name="aksi" value="sewa">
         
