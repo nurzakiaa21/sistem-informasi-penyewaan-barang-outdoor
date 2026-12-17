@@ -26,7 +26,5 @@ abstract class BarangOutdoor implements SewaInterface {
     }
 
     abstract public function hitungBiayaSewa(): float;
-    // Metode abstrak yang wajib ditulis ulang (overridden) oleh kelas turunannya (Polymorphism)
 }
-// Akhir dari abstract class
 ?>
